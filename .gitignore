@@ -1,0 +1,8 @@
+build/
+*-build/
+.DS_Store
+*.cas
+*.CAS
+*.bin
+*.p6
+cassette-verification.png
